@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>МАРТдекор · Анализ конкурентов</title>
+  <style>
+    :root { color-scheme: light; background: #f4efe7; color: #292822; font-family: system-ui, sans-serif; }
+    body { margin: 0; }
+    main { width: min(100% - 2rem, 64rem); margin: 3rem auto; line-height: 1.6; }
+    h1, h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.15; }
+    h1 { font-size: clamp(2.3rem, 6vw, 4rem); margin: 1rem 0; }
+    h2 { font-size: 1.9rem; margin: 0 0 .6rem; }
+    a { color: #42502f; text-underline-offset: .18em; }
+    p { margin: .6rem 0; }
+    .intro { max-width: 48rem; margin-bottom: 1.8rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
+    article, .conclusions { background: #fffdf8; padding: 1.35rem; border: 1px solid #ded6c8; border-radius: .6rem; }
+    .conclusions { margin-top: 1rem; }
+    ol { padding-left: 1.4rem; }
+    li + li { margin-top: .55rem; }
+    .date, .sources { font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Материалы проекта"><a href="../">← Прототип сайта</a></nav>
+    <h1>Анализ конкурентов</h1>
+    <div class="intro">
+      <p class="date">МАРТдекор · Ростов-на-Дону · 26 ноября 2026</p>
+      <p>Три местных продавца с пересекающимся ассортиментом. Сравнили, что покупатель может узнать о материалах, услугах и заказе до визита в салон.</p>
+    </div>
+    <section class="grid" aria-label="Сравнение конкурентов">
+      <article>
+        <h2>М-Декор</h2>
+        <p>Салон-студия на Кировском проспекте, 122. Представляет обои, краски, декоративную штукатурку, панели и лепнину.</p>
+        <p>На сайте описаны колеровка в салоне и доставка по России. Для уточнения цен и наличия на главной предлагают позвонить.</p>
+        <p class="sources"><a href="https://m-decor-salon.ru/">Сайт салона</a> · <a href="https://rodecor.ru/contacts/stores/999/">Карточка у RODECOR</a></p>
+      </article>
+      <article>
+        <h2>Бомонд</h2>
+        <p>У сети есть салон на улице Нансена, 150А. В каталоге сети представлены обои, краски, лепнина и панели, а также плитка и сантехника.</p>
+        <p>Поставщик Piterra подтверждает обои и лепнину RODECOR в салоне на Нансена. Цены, наличие и условия доставки по этому адресу следует уточнять по выбранной позиции.</p>
+        <p class="sources"><a href="https://bomondceramica.ru/catalog/">Каталог сети</a> · <a href="https://bomondceramica.ru/contacts/">Адрес салона</a> · <a href="https://www.piterra.ru/company/contacts/rostov-na-donu/">Карточка у поставщика</a></p>
+      </article>
+      <article>
+        <h2>Джем Декор</h2>
+        <p>Ростовский онлайн-каталог включает лепнину, панели, краски, декоративные покрытия, обои и фрески.</p>
+        <p>Компания указывает, что цены и наличие доступны в каталоге. На сайте есть корзина и отдельные страницы с условиями доставки и самовывоза.</p>
+        <p class="sources"><a href="https://rostov.djemdecor.ru/catalog/">Каталог</a> · <a href="https://rostov.djemdecor.ru/help/faq/">Вопросы о заказе</a> · <a href="https://rostov.djemdecor.ru/help/delivery/">Доставка</a></p>
+      </article>
+    </section>
+    <section class="conclusions">
+      <h2>Что показать на сайте МАРТдекора</h2>
+      <ol>
+        <li><strong>Как проходит подбор.</strong> Клиент присылает фото или проект, салон предлагает сочетания материалов. В прототипе этот путь начинается с кнопки «Подобрать материалы».</li>
+        <li><strong>Что можно поручить салону.</strong> На сайте МАРТдекора уже описаны расчёт количества, колеровка, комплектация проекта и образцы на объект. Эти услуги стоит сделать заметными рядом с каталогом. <a href="https://martdecor.online/about-us/">Услуги МАРТдекора</a></li>
+        <li><strong>Как узнать цену и наличие.</strong> Покупателю нужен быстрый переход к вопросу по конкретному материалу. Если салон сможет регулярно обновлять данные, их можно добавить в карточки.</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
